@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>蜜蜂授粉小遊戲</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 遊戲主畫面 -->
+  <div id="game-container">
+
+    <!-- 底圖 -->
+    <img id="background" src="上課資源-20260507T055737Z-3-001/上課資源/bg.png" alt="背景" />
+
+    <!-- 花朵 A（左側偏中） -->
+    <img id="flower-a" src="上課資源-20260507T055737Z-3-001/上課資源/flower1.png" alt="花朵A" />
+
+    <!-- 花朵 B（右側） -->
+    <img id="flower-b" src="上課資源-20260507T055737Z-3-001/上課資源/Flower-4.png" alt="花朵B" />
+
+    <!-- 授粉完成標記（碰到該朵花後顯示在花的上方） -->
+    <img id="ok-a" class="flower-ok" src="上課資源-20260507T055737Z-3-001/上課資源/ok.png" alt="" />
+    <img id="ok-b" class="flower-ok" src="上課資源-20260507T055737Z-3-001/上課資源/ok.png" alt="" />
+
+    <!-- 蜻蜓（畫面中上方，靠右飄浮） -->
+    <img id="dragonfly" src="上課資源-20260507T055737Z-3-001/上課資源/dragonfly.png" alt="蜻蜓" />
+
+    <!-- 青蔥（底部草地上） -->
+    <img id="onion" src="上課資源-20260507T055737Z-3-001/上課資源/scallion.png" alt="青蔥" />
+
+    <!-- 蜜蜂置於場景精靈最上層（高於花、蜻蜓、青蔥、OK 圖） -->
+    <img id="bee" src="上課資源-20260507T055737Z-3-001/上課資源/bee.png" alt="蜜蜂" />
+
+    <!-- 方向控制區（獨立區塊） -->
+    <div id="controls">
+      <div id="arrow-up">
+        <img src="上課資源-20260507T055737Z-3-001/上課資源/arrow.png" alt="上" />
+      </div>
+      <div id="arrow-middle-row">
+        <div id="arrow-left">
+          <img src="上課資源-20260507T055737Z-3-001/上課資源/arrow.png" alt="左" />
+        </div>
+        <div id="arrow-right">
+          <img src="上課資源-20260507T055737Z-3-001/上課資源/arrow.png" alt="右" />
+        </div>
+      </div>
+      <div id="arrow-down">
+        <img src="上課資源-20260507T055737Z-3-001/上課資源/arrow.png" alt="下" />
+      </div>
+    </div>
+
+    <!-- 兩朵花都授粉後顯示 -->
+    <div id="success-overlay" aria-live="polite">
+      <p id="success-message">授粉成功</p>
+    </div>
+
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
